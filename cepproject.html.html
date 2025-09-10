@@ -1,0 +1,2023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Selfcare</title>
+  <style>
+    /* CSS will come in next chunk */
+    /* ===== General Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: white;
+  background-image: url(https://static.vecteezy.com/system/resources/previews/007/278/150/non_2x/dark-background-abstract-with-light-effect-vector.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding-bottom: 60px;
+  cursor: url("https://downloads.totallyfreecursors.com/cursor_files/bee.ani"),
+          url("https://downloads.totallyfreecursors.com/thumbnails/bee.gif"), auto;
+}
+
+/* ===== Header ===== */
+header {
+  width: 100%;
+  background-image: url('header%202%20okay.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  padding: 15px 0;
+  text-align: center;
+  margin-bottom: 30px;
+  color: white;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+/* ===== Top 4 Form Boxes ===== */
+.form-row {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 1000px;
+  padding: 20px;
+}
+
+.form-box {
+  flex: 1;
+  max-width: 250px;
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+
+.form-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+  border-radius: 8px;
+}
+
+.form-box h2,
+.form-box .action-btn {
+  position: relative;
+  z-index: 1;
+}
+
+.form-box h2 {
+  margin-bottom: 16px;
+  color: #fff;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.action-btn {
+  padding: 12px 20px;
+  background-color: #00796b;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.action-btn:hover {
+  background-color: #004d40;
+}
+
+/* ===== Unique Backgrounds for Form Boxes ===== */
+#box-medicare {
+  background-image: url('https://thumbs.dreamstime.com/b/serene-mountain-lake-reflecting-sky-misty-forest-background-nature-scene-serene-mountain-lake-reflecting-sky-misty-forest-361327591.jpg');
+}
+
+#box-solute {
+  background-image: url('https://images.unsplash.com/photo-1532012197267-da84d127e765');
+}
+
+#box-compo {
+  background-image: url('https://img.freepik.com/free-photo/anime-coffee-shop-illustration_23-2151764683.jpg');
+}
+
+#box-goon {
+  background-image: url('https://wallpapers.com/images/featured/lo-fi-mvqzjym6ie17firw.jpg');
+}
+
+/* ===== Bottom 5 Boxes ===== */
+.new-container {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+.new-box {
+  width: 180px;
+  height: 180px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  text-align: center;
+  color: white;
+}
+
+.new-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 0;
+  border-radius: 8px;
+}
+
+.new-box button,
+.new-box h3 {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+}
+
+.new-box button {
+  margin-bottom: 10px;
+  background-color: #00796b;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.new-box button:hover {
+  background-color: #004d40;
+}
+
+/* Unique Backgrounds for New Boxes */
+.new-box:nth-child(1) {
+  background-image: url('https://images.unsplash.com/photo-1525097487452-6278ff080c31');
+}
+.new-box:nth-child(2) {
+  background-image: url('https://images.unsplash.com/photo-1568605114967-8130f3a36994');
+}
+.new-box:nth-child(3) {
+  background-image: url('https://e0.pxfuel.com/wallpapers/357/92/desktop-wallpaper-chill-anime-lofi-relaxing-anime.jpg');
+}
+.new-box:nth-child(4) {
+  background-image: url('https://pixelz.cc/wp-content/uploads/2024/03/lofi-girl-painting-uhd-4k-wallpaper.jpg');
+}
+.new-box:nth-child(5) {
+  background-image: url('https://i.pinimg.com/736x/0f/f7/e1/0ff7e15546ec1b1531eb2afd1cf8a5ff.jpg');
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background-color: #333;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 0;
+  box-shadow: 0 -2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+  color: #f2f2f2;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 10px;
+}
+
+.navbar a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+.navbar a.active {
+  background-color: #04AA6D;
+  color: white;
+}
+
+/* ===== Floating Button ===== */
+.floating-btn {
+  position: fixed;
+  left: 20px;
+  bottom: 80px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #00796b;
+  color: white;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+.floating-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ===== General Overlay Styles ===== */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.8);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.overlay.active {
+  display: flex;
+}
+
+.overlay-content {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  width: 80%;
+  max-width: 400px;
+  text-align: center;
+  color: #00796b;
+}
+
+.overlay-content h2 {
+  margin-bottom: 20px;
+  color: #00796b;
+}
+
+.overlay-content button {
+  padding: 10px 20px;
+  background-color: #00796b;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.overlay-content button:hover {
+  background-color: #004d40;
+}
+
+/* ===== Playlist Modal ===== */
+#playlist-modal {
+  position: fixed;
+  top: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-image: url("https://cdn.wallpapersafari.com/13/63/fwKLIJ.jpg");
+  border-radius: 10px;
+  padding: 25px 30px;
+  width: 320px;
+  max-width: 90%;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  display: none;
+  flex-direction: column;
+  z-index: 1500;
+  text-align: center;
+  color: #ddd;
+}
+
+#playlist-modal.active {
+  display: flex;
+}
+
+#playlist-modal h2 {
+  color: #eefbf9;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+#playlist-modal button.option-btn {
+  background-color: #00796b;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  margin: 6px 0;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+#playlist-modal button.option-btn:hover {
+  background-color: #004d40;
+}
+
+/* ===== Song Modal ===== */
+#song-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  background-image: url("https://i.ytimg.com/vi/_q5aOMkfRnM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCP6eedJbIDbb-vXKCh2CWBFjJwIQ");
+  border-radius: 10px;
+  padding: 25px 30px;
+  width: 320px;
+  max-width: 90%;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  display: none;
+  flex-direction: column;
+  z-index: 1600;
+  color: #f1f6f5;
+}
+
+#song-modal.active {
+  display: flex;
+}
+
+#song-modal h2 {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+#song-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#song-links button.song-link {
+  width: 100%;
+  padding: 12px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #00796b;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#song-links button.song-link:hover {
+  background-color: #004d40;
+}
+
+/* Close button */
+.close-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #00796b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  align-self: center;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.close-btn:hover {
+  background-color: #004d40;
+}
+
+/* ===== About Overlay ===== */
+#about-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.85);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 3000;
+}
+
+#about-overlay.active {
+  display: flex;
+}
+
+.about-overlay-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 90%;
+  max-height: 85%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-overlay-content h2 {
+  color: #00796b;
+  margin-bottom: 15px;
+}
+
+/* About Slider */
+.about-slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.about-img-box {
+  width: 300px;
+  height: 200px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  flex-shrink: 0;
+}
+
+.about-img-box img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+}
+
+.slider-btn {
+  background-color: #00796b;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.slider-btn:hover {
+  background-color: #004d40;
+}
+
+/* ===== Relax & Unwind Overlay ===== */
+#relax-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.relax-overlay-content {
+  position: relative;
+  background: url('https://i.ytimg.com/vi/i43tkaTXtwI/maxresdefault.jpg') no-repeat center center/cover;
+  padding: 20px;
+  border-radius: 10px;
+  width: 320px;
+  text-align: center;
+  margin: 100px auto;
+  color: #fff;
+}
+
+.close-icon {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  cursor: pointer;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+#timer-minutes {
+  padding: 8px;
+  font-size: 1rem;
+  width: 80%;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+#timer-display {
+  font-size: 2rem;
+  margin-top: 15px;
+  color: #00796b;
+}
+
+/* ===== Fade-in and Fade-out Animations ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.95); }
+}
+
+.fade-in {
+  display: flex !important;
+  animation: fadeIn 0.4s ease forwards;
+}
+
+.fade-out {
+  animation: fadeOut 0.3s ease forwards;
+}
+
+/* ===== Food Diary Modal ===== */
+#food-diary-modal .overlay-content {
+  background: url("https://thumbs.dreamstime.com/b/japanese-street-food-market-night-lantern-anime-digital-painting-style-looping-k-video-animation-background-japanese-342159762.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+#food-diary-steps h3,
+#food-diary-steps p,
+#food-diary-steps li {
+  background: rgba(0,0,0,0.8);
+  padding: 6px 10px;
+  border-radius: 6px;
+  display: block;
+  color: white;
+  margin-bottom: 6px;
+}
+
+/* Buttons for Food Diary */
+#food-diary-steps button {
+  display: block;
+  margin: 10px auto;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.veg-btn {
+  background: #4CAF50;
+  color: white;
+}
+
+.veg-btn:hover {
+  background: #388E3C;
+}
+
+.nonveg-btn {
+  background: #F44336;
+  color: white;
+}
+
+.nonveg-btn:hover {
+  background: #C62828;
+}
+
+.overlay-content {
+  background:url("https://img.freepik.com/free-vector/gradient-lo-fi-illustrations_52683-84144.jpg?semt=ais_hybrid&w=740&q=80");
+  text-align: center;
+  color: white;
+  
+}
+
+/* ===== Feedback Overlay ===== */
+#feedback-overlay .overlay-content {
+  background: #ffffff;
+  color: #00796b;
+  text-align: center;
+}
+
+#feedback-overlay textarea,
+#feedback-overlay input[type="email"] {
+  font-size: 1rem;
+}
+
+#feedback-overlay h2 {
+  margin-bottom: 15px;
+  color: #00796b;
+}
+
+/* ===== Challenge Overlay ===== */
+#challenge-overlay .overlay-content {
+  background: url("https://images7.alphacoders.com/135/1354305.jpeg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color:white;
+  text-align: left;
+  max-width: 400px;
+  margin: auto;
+}
+
+#challenge-list label {
+  display: block;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.close-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.close-btn {
+  background: #00796b;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.close-btn:hover {
+  background: #004d40;
+}
+
+#challenge-overlay h2 {
+  background: #00796b; /* teal */
+  color: white;        /* text color */
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Food Diary title color */
+#food-diary-modal h2 {
+  color: white; 
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* ===== Mood Check Overlay ===== */
+#mood-overlay .overlay-content h2 {
+    color: white;
+}
+
+
+/* ===== Welcome Overlay ===== */
+#overlay .overlay-content {
+    background: url("https://thumbs.dreamstime.com/b/nice-theme-landscape-anime-background-colors-349421212.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: black;
+    border-radius: 10px;
+    padding: 30px;
+    width: 80%;
+    max-width: 400px;
+    text-align: center;
+
+
+}
+/* Welcome Overlay tweaks */
+#overlay {
+    background-color: rgba(255,255,255,0.1); /* lighter overlay behind content */
+}
+
+#overlay .overlay-content h2 {
+    color: #1e1e1e; /* change to any color you like */
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+
+
+/* ===== Overlay Base Ainamation ===== */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  visibility: hidden;
+  opacity: 0;
+  backdrop-filter: blur(0px);
+  transition: opacity 0.6s ease, backdrop-filter 0.6s ease;
+  z-index: 999;
+}
+
+/* When active */
+.overlay.active {
+  visibility: visible;
+  opacity: 1;
+  backdrop-filter: blur(6px);
+}
+
+/* Overlay Content Animation */
+.overlay-content {
+  background: #fff;
+  color: #333;
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 400px;
+  text-align: center;
+  transform: scale(0.9);
+  opacity: 0;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* When overlay is active */
+.overlay.active .overlay-content {
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* ===== Buttons ===== */
+button, .btn {
+  position: relative;
+  overflow: hidden;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #edbe32;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover, .btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(0,0,0,0.3);
+}
+
+/* Ripple effect on click */
+button::after, .btn::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(255,255,255,0.5);
+  transform: scale(0);
+  border-radius: inherit;
+  opacity: 0;
+  transition: transform 0.4s ease, opacity 0.6s ease;
+}
+
+button:active::after, .btn:active::after {
+  transform: scale(2);
+  opacity: 0;
+}
+
+/* ===== Blue Neon Glow for Containers & Overlays ===== */
+.container,
+.overlay-content {
+  box-shadow: 0 0 15px rgba(0, 153, 255, 0.8),
+              0 0 30px rgba(0, 153, 255, 0.6),
+              0 0 45px rgba(0, 153, 255, 0.4);
+  transition: box-shadow 0.4s ease, transform 0.3s ease;
+  border-radius: 16px; /* smoother edges */
+}
+
+/* Epic Hover Effect */
+.container:hover,
+.overlay-content:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(0, 153, 255, 1),
+              0 0 50px rgba(0, 153, 255, 0.8),
+              0 0 75px rgba(0, 153, 255, 0.6);
+}
+
+/* ===== Blue Neon Glow for Containers & Overlays ===== */
+.container,
+.overlay-content {
+  box-shadow: 0 0 15px rgba(0, 153, 255, 0.8),
+              0 0 30px rgba(0, 153, 255, 0.6),
+              0 0 45px rgba(0, 153, 255, 0.4);
+  transition: box-shadow 0.4s ease, transform 0.3s ease;
+  border-radius: 16px; /* smooth look */
+}
+
+/* Epic Hover Effect */
+.container:hover,
+.overlay-content:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(0, 153, 255, 1),
+              0 0 50px rgba(0, 153, 255, 0.8),
+              0 0 75px rgba(0, 153, 255, 0.6);
+}
+
+/* ===== Epic Blue Neon Glow for All Boxes & Overlays ===== */
+.blue-glow {
+  box-shadow:
+    0 0 10px rgba(0, 153, 255, 0.8),
+    0 0 20px rgba(0, 153, 255, 0.6),
+    0 0 30px rgba(0, 153, 255, 0.4),
+    0 0 40px rgba(0, 153, 255, 0.3);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.blue-glow:hover {
+  transform: scale(1.03);
+  box-shadow:
+    0 0 20px rgba(0, 153, 255, 1),
+    0 0 40px rgba(0, 153, 255, 0.8),
+    0 0 60px rgba(0, 153, 255, 0.6),
+    0 0 80px rgba(0, 153, 255, 0.4);
+}
+
+
+
+/* ===== Neon Glow for ALL Modals ===== */
+.modal, .overlay, #playlist-modal, #study-jam-modal {
+  box-shadow: 0 0 15px rgba(0, 153, 255, 0.8),
+              0 0 30px rgba(0, 153, 255, 0.6),
+              0 0 45px rgba(0, 153, 255, 0.4);
+  transition: box-shadow 0.4s ease, transform 0.3s ease;
+  border-radius: 16px;
+}
+
+/* Neon glow effect */
+.neon-overlay {
+  box-shadow: 0 0 15px rgba(0, 153, 255, 0.8),
+              0 0 30px rgba(0, 153, 255, 0.6),
+              0 0 45px rgba(0, 153, 255, 0.4);
+  border-radius: 16px;
+  transition: box-shadow 0.4s ease, transform 0.3s ease;
+}
+
+
+
+.overlay-content {
+  background: #fff;
+  color: #333;
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 400px;
+  text-align: center;
+  transform: scale(0.9);
+  opacity: 0;
+  transition: transform 0.5s ease, opacity 0.5s ease, box-shadow 0.3s ease;
+  box-shadow: 0 0 15px rgba(0, 153, 255, 0.8),
+              0 0 30px rgba(0, 153, 255, 0.6),
+              0 0 45px rgba(0, 153, 255, 0.4);
+}
+
+.overlay.active .overlay-content {
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* Bee's Eye View Overlay Styling */
+
+#bee-overlay .overlay-content {
+  background: url("https://www.shutterstock.com/shutterstock/videos/3472976905/thumb/1.jpg?ip=x480");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  color: white; 
+}
+
+#mood-overlay .overlay-content {
+  background: url("https://i.ytimg.com/vi/gWp8xxB2PxM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAQQ9Dq6Hq8V75IRDPtCjV4qhLsgQ") no-repeat center center/cover;
+  padding: 25px;
+  border-radius: 15px;
+  color: white;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+.overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.overlay.active {
+  display: flex;
+}
+
+
+
+
+.option-btn, .close-btn {
+  display: block;
+  margin: 10px auto;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Target only overlay titles */
+.overlay-content h2 {
+  color:  white; /* yellow */
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Nestle Into Calm Overlay Background */
+#calm-overlay .overlay-content {
+  background-image: url("https://4kwallpapers.com/images/wallpapers/lofi-japanese-4480x2520-14884.jpg"); /* Replace with any image URL you want */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  width: 350px;
+  color: white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* To-Do List Routine Overlay Background */
+#todo-overlay .overlay-content {
+  background-image: url("https://t3.ftcdn.net/jpg/08/46/36/74/360_F_846367415_FOjy89xF9eqmnI5Mm9FUsj3ZyGPbboIa.jpg"); /* Replace with any image URL you like */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center; 
+  width: 350px;
+  color: white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+
+#feedback-overlay .overlay-content {
+  background: linear-gradient(135deg, #FFD700, #FF8C00); /* yellow to orange gradient */
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: 100px auto;
+  color: black; /* black text for better contrast with yellow/orange */
+}
+
+#feedback-overlay .overlay-content h2 {
+  color: black;
+}
+
+/* Hide overlays by default */
+.overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Show overlay when active */
+.overlay.active {
+  display: flex;
+}
+
+.overlay-content {
+  background: #fff;
+  color: #000;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+}
+
+/* Overlay Base Nav */
+.overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Active state (show overlay) */
+.overlay.active {
+  display: flex;
+}
+
+.overlay-content {
+  background: linear-gradient(135deg, #FFD700, #FF8C00); /* yellow → orange */
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 90%;
+  margin: auto;
+  color: black; /* text contrast */
+  text-align: center;
+  color: #000;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Hive Overlay base */
+#hive-overlay .overlay-content {
+  background:url("https://www.shutterstock.com/shutterstock/videos/3467172203/thumb/1.jpg?ip=x480");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: black; /* better contrast */
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 600px;
+  width: 90%;
+}
+
+#hive-overlay textarea {
+  background: url("https://images.unsplash.com/photo-1503264116251-35a269479413?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80")
+              no-repeat center center/cover;
+  color: white; /* text color to contrast */
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #FFD700; /* golden border to match hive theme */
+}
+
+
+#feedback-overlay .overlay-content {
+  background: url("https://static.vecteezy.com/system/resources/thumbnails/038/702/883/large/messy-bed-cozy-at-night-rainy-cartoon-animation-midnight-resting-interior-4k-motion-graphic-moon-nighttime-window-bedroom-2d-animated-background-full-frame-after-hours-lofi-live-wallpaper-video.jpg")
+              no-repeat center center/cover;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+}
+
+#credits-overlay .overlay-content {
+  background: url("https://f4.bcbits.com/img/a1156147878_16.jpg")
+              no-repeat center center/cover;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+}
+
+@keyframes flyUp {
+  0% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  25% { transform: translate(20px, -50px) rotate(20deg); }
+  50% { transform: translate(-20px, -100px) rotate(-20deg); }
+  75% { transform: translate(15px, -150px) rotate(15deg); }
+  100% { transform: translate(0, -200px) rotate(360deg); opacity: 0; }
+}
+
+.bee-fly {
+  animation: flyUp 2s linear forwards;
+  width: 40px;
+  height: 40px;
+  position: fixed;
+  z-index: 9999;
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Health Hives</h1>
+  </header>
+
+  <!-- Top 4 Form Boxes -->
+  <div class="form-row">
+    <div class="form-box blue-glow" id="box-medicare">
+      <h2>Join The Hive</h2>
+       <button class="action-btn" onclick="openHiveOverlay()">Buzz In</button>
+    </div>
+    <div class="form-box blue-glow" id="box-solute">
+      <h2>Bee Basic: QnA</h2>
+     <button class="action-btn" onclick="openMoodOverlay()">Buzz In</button>
+    </div>
+    <div class="form-box blue-glow" id="box-compo">
+      <h2>Bees In Touch</h2>
+     <button onclick="openChallengeOverlay()" class="action-btn">Buzz In</button>
+    </div>
+    <div class="form-box blue-glow" id="box-goon">
+      <h2>The Bees's Eye View</h2>
+     <button class="action-btn" onclick="openBeeOverlay()">Buzz In</button>
+    </div>
+  </div>
+
+  <!-- Bottom 5 Boxes -->
+  <div class="new-container ">
+    <div class="new-box blue-glow">
+      <button onclick="openFoodDiary()">Buzz In</button>
+      <h3>Food Diary</h3>
+    </div>
+    <div class="new-box blue-glow">
+      <button id="calmBtn">Buzz In</button>
+      <h3>Nestle Into Calm</h3>
+    </div>
+    <div class="new-box blue-glow">
+      <button id="playlist-buzz">Buzz In</button>
+      <h3>PlayList: Clam Jam</h3>
+    </div>
+    <div class="new-box blue-glow">
+     <button id="buzzBtn" class="action-btn">Buzz In</button>
+      <h3>To-Do-List</h3>
+    </div>
+    <div class="new-box blue-glow">
+      <button onclick="openRelaxOverlay()">Buzz In</button>
+      <h3>Relax & Unwind</h3>
+    </div>
+  </div>
+
+  <!-- Relax & Unwind Overlay -->
+  <div id="relax-overlay">
+    <div class="relax-overlay-content blue-glow">
+      <span class="close-btn" onclick="closeRelaxOverlay()">Close</span>
+      <h2>Relax & Meditate</h2>
+      <iframe id="yt-meditation" src="https://youtu.be/FjHGZj2IjBk?si=U6OEwvIqA1hBdOBZ" frameborder="0" allow="autoplay; encrypted-media" style="display:none;"></iframe>
+      <input type="number" id="minutes" placeholder="Minutes" min="0">
+      <input type="number" id="seconds" placeholder="Seconds" min="0" max="59">
+      <button class="button" onclick="startMeditation()">Start Timer</button>
+      <p id="timer-display"></p>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About Us</a>
+    <a href="javascript:void(0)" onclick="openCreditsOverlay()">Credits</a>
+    <a href="#feedback">Feedback</a>
+  </div>
+
+  <!-- Floating Button -->
+  <button class="floating-btn" onclick="toggleOverlay()">Click</button>
+
+  <!-- Welcome Overlay -->
+  <div class="overlay" id="overlay">
+    <div class="overlay-content">
+      <h2>Welcome to Selfcare</h2>
+      <p>Your journey to better health starts here.</p>
+      <button onclick="toggleOverlay()">Close</button>
+    </div>
+  </div>
+
+  <!-- Playlist Modal -->
+  <div id="playlist-modal">
+    <h2>Select Jam</h2>
+    <button class="option-btn" data-jam="study">Study Jam</button>
+    <button class="option-btn" data-jam="relax">Relax Jam</button>
+    <button class="option-btn" data-jam="meditate">Meditate Jam</button>
+    <button class="option-btn" data-jam="dream">Dream Jam</button>
+    <button class="close-btn" id="close-playlist-modal">Close</button>
+  </div>
+
+  <!-- Song Links Modal -->
+  <div id="song-modal">
+    <h2 id="song-title"></h2>
+    <div id="song-links"></div>
+    <button class="close-btn" id="close-song-modal">Close</button>
+  </div>
+
+  <!-- About Us Overlay -->
+  <div id="about-overlay">
+    <div class="about-overlay-content">
+      <h2>About Us</h2>
+      <div class="about-slider">
+        <button class="slider-btn" id="prev-btn">⬅</button>
+        <div class="about-img-box">
+          <img id="about-img" src="https://via.placeholder.com/300x200" alt="About Image">
+        </div>
+        <button class="slider-btn" id="next-btn">➡</button>
+      </div>
+      <button onclick="toggleAboutOverlay()">Close</button>
+    </div>
+  </div>
+
+  <!-- Food Diary Modal -->
+  <div id="food-diary-modal" class="overlay">
+    <div class="overlay-content" id="food-diary-content">
+      <h2>Food Diary</h2>
+      <div id="food-diary-steps"></div>
+      <button class="close-btn" onclick="closeFoodDiary()">Close</button>
+    </div>
+  </div>
+
+  <!-- Mood Check Overlay -->
+<div id="mood-overlay" class="overlay">
+  <div class="overlay-content">
+    <h2>Mood Check 🐝</h2>
+    <div id="mood-questions">
+      <!-- Questions will be injected by JS -->
+    </div>
+    <button class="close-btn" onclick="closeMoodOverlay()">Close</button>
+  </div>
+</div>
+
+
+<!-- Feedback Overlay -->
+<div id="feedback-overlay" class="overlay">
+  <div class="overlay-content">
+    <h2>We Value Your Feedback 🐝</h2>
+    <form id="feedback-form" action="https://formspree.io/f/xjkejwyv" method="POST">
+      <textarea name="message" rows="5" placeholder="Type your feedback here..." required style="width:100%;padding:10px;border-radius:6px;border:1px solid #ccc;"></textarea>
+      <br><br>
+      <input type="email" name="email" placeholder="Your Email (optional)" style="width:100%;padding:10px;border-radius:6px;border:1px solid #ccc;">
+      <br><br>
+      <button type="submit" class="action-btn">Submit</button>
+      <button type="button" class="close-btn" onclick="closeFeedbackOverlay()">Close</button>
+    </form>
+  </div>
+</div>
+
+<!-- ===== Self-Care Challenge Overlay ===== -->
+<div id="challenge-overlay" class="overlay">
+  <div class="overlay-content">
+    <h2>Self-Care Challenge</h2>
+    <p>Complete tasks to earn EXP and increase your rank!</p>
+
+    <div id="challenge-list"></div>
+    <br>
+    <p><b>EXP:</b> <span id="exp-points">0</span></p>
+    <p><b>Rank:</b> <span id="user-rank">Noob</span></p>
+    <br>
+    <div class="close-container">
+  <button onclick="closeChallengeOverlay()" class="close-btn">Close</button>
+</div>
+
+  </div>
+</div>
+
+
+<!-- Bee's Eye View Overlay -->
+<div id="bee-overlay" class="overlay">
+  <div class="overlay-content">
+    <h2>🐝 Bee’s Eye View</h2>
+    <p id="quote">Click the button to get inspired!</p>
+    <button onclick="generateQuote()">New Quote</button>
+    <button class="close-btn" onclick="closeBeeOverlay()">Close</button>
+  </div>
+</div>
+
+<!-- To-Do List Routine Overlay -->
+<div id="todo-overlay" class="overlay blue-glow">
+  <div class="overlay-content blue-glow">
+    <h2>📅 Choose Your Routine</h2>
+    <button class="option-btn" onclick="showRoutine('study')">Study Routine</button>
+    <button class="option-btn" onclick="showRoutine('daily')">Daily Routine</button>
+    <button class="option-btn" onclick="showRoutine('sleep')">Sleep Routine</button>
+    <button class="option-btn" onclick="showRoutine('meal')">Meal Routine</button>
+    <button class="option-btn" onclick="showRoutine('self')">Self Routine</button>
+    <br><br>
+    <button class="close-btn" onclick="closeTodoOverlay()">Close</button>
+  </div>
+</div>
+
+<!-- Nestle Into Calm Overlay -->
+<div id="calm-overlay" class="overlay">
+  <div class="overlay-content">
+    <h2>😴 Choose Your Sleep Song</h2>
+    <button class="option-btn" onclick="playSong('camping')">Camping</button>
+    <button class="option-btn" onclick="playSong('raining')">Raining</button>
+    <button class="option-btn" onclick="playSong('forest-night')">Forest Night</button>
+    <button class="option-btn" onclick="playSong('forest-day')">Forest Day</button>
+    <button class="option-btn" onclick="playSong('asmr')">Rubbing ASMR</button>
+    <br><br>
+    <button class="option-btn" onclick="stopSong()">⏹ Stop Sound</button>
+    <br><br>
+    <button class="close-btn" onclick="closeCalmOverlay()">Close</button>
+    <div id="audio-player"></div>
+  </div>
+</div>
+
+<!-- Credits Overlay -->
+<div id="credits-overlay" class="overlay">
+  <div class="overlay-content">
+    <h2>🎵 Credits</h2>
+
+    <h3>Song Artist 🐝</h3>
+    <ul style="text-align:left; margin: 10px 0; line-height: 1.6;">
+      <li>Greenred Production</li>
+      <li>Lofi Song Room</li>
+      <li>The Soul of Wind</li>
+      <li>Deep Smooth Relax India</li>
+      <li>Blue Berry Meditation</li>
+      <li>Tim Janis</li>
+      <li>Nu Meditation Songs</li>
+      <li>Nova Relax Now</li>
+    </ul>
+
+    <h3>Image Artist 🐝</h3>
+    <ul style="text-align:left; margin: 10px 0; line-height: 1.6;">
+      <li>Freepicki</li>
+      <li>Userstlye Mono</li>
+      <li>Picturecloud</li>
+      <li>Abyys Art</li>
+      <li>Dreamer</li>
+    </ul>
+
+    <p style="margin-top:15px; font-size:14px; color:#555;">
+      <em>This site is for educational & self-care purposes only. All rights belong to their respective owners.</em>
+    </p>
+
+    <button onclick="closeCreditsOverlay()">Close</button>
+  </div>
+</div>
+
+
+<!-- Hive Overlay -->
+<div id="hive-overlay" class="overlay">
+  <div class="overlay-content">
+    <h2>🐝 Welcome to the Hive</h2>
+    <textarea readonly style="width:100%; height:200px; padding:10px; border-radius:8px; border:1px solid #ccc; font-size:14px;">
+📌 Website Container Info:
+
+1️⃣ Mood Overlay – Choose and track your daily mood.  
+2️⃣ Bee’s Eye View – Random motivational quotes for positivity.  
+3️⃣ Challenge Overlay – Small daily challenges for growth.  
+4️⃣ To-Do Overlay – Organize and manage your daily routine.  
+5️⃣ Calm Overlay – Relaxation and mindfulness features.  
+6️⃣ Feedback Overlay – Send feedback to improve the site.  
+7️⃣ Playlist Overlay – Relaxing background music.  
+8️⃣ Credits Overlay – Acknowledgements to creators & sources.  
+    </textarea>
+    <br><br>
+    <button onclick="closeHiveOverlay()">Close</button>
+  </div>
+</div>
+
+<audio id="pop-sound" src="https://www.soundjay.com/button/sounds/button-16.mp3"></audio>
+
+<img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" class="bee" style="display:none;position:absolute;width:40px;height:40px;z-index:9999;">
+
+
+  <!-- JS will come in next chunk -->
+   <script>
+// ===== Overlay Toggle =====
+function toggleOverlay() {
+  document.getElementById('overlay').classList.toggle('active');
+}
+
+// ===== Relax Overlay Functions =====
+let meditationInterval;
+
+function openRelaxOverlay() {
+  document.getElementById("relax-overlay").style.display = "flex";
+}
+
+function closeRelaxOverlay() {
+  document.getElementById("relax-overlay").style.display = "none";
+  document.getElementById("yt-meditation").src = "";
+  clearInterval(meditationInterval);
+  document.getElementById("timer-display").textContent = "";
+}
+
+function startMeditation() {
+  clearInterval(meditationInterval);
+  let minutes = parseInt(document.getElementById("minutes").value) || 0;
+  let seconds = parseInt(document.getElementById("seconds").value) || 0;
+  let totalSeconds = minutes * 60 + seconds;
+  const timerDisplay = document.getElementById("timer-display");
+  const ytMeditation = document.getElementById("yt-meditation");
+
+  // Start YouTube meditation audio
+  ytMeditation.src = "https://www.youtube.com/embed/2OEL4P1Rz04?autoplay=1&loop=1&playlist=2OEL4P1Rz04";
+
+  meditationInterval = setInterval(() => {
+    if (totalSeconds <= 0) {
+      clearInterval(meditationInterval);
+      timerDisplay.textContent = "Time's up 🌸";
+      ytMeditation.src = ""; // stop YouTube
+      return;
+    }
+    let mins = Math.floor(totalSeconds / 60);
+    let secs = totalSeconds % 60;
+    timerDisplay.textContent = `${mins}:${secs < 10 ? "0" : ""}${secs}`;
+    totalSeconds--;
+  }, 1000);
+}
+
+// ===== About Overlay Functions =====
+function toggleAboutOverlay() {
+  document.getElementById('about-overlay').classList.toggle('active');
+}
+
+document.querySelector('.navbar a[href="#about"]').addEventListener('click', (e) => {
+  e.preventDefault();
+  toggleAboutOverlay();
+});
+
+// About slider images
+const aboutImages = [
+  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy2vWZiq_dWbFLmEE9BuB4HtYR7gTeQ4D9Fg&s",
+  "https://via.placeholder.com/300x200?text=About+2",
+  "https://via.placeholder.com/300x200?text=About+3",
+  "https://via.placeholder.com/300x200?text=About+4",
+  "https://via.placeholder.com/300x200?text=About+5"
+];
+
+let currentIndex = 0;
+const aboutImg = document.getElementById("about-img");
+
+function showImage(index) {
+  if (index < 0) currentIndex = aboutImages.length - 1;
+  else if (index >= aboutImages.length) currentIndex = 0;
+  else currentIndex = index;
+  aboutImg.src = aboutImages[currentIndex];
+}
+
+document.getElementById("prev-btn").addEventListener("click", () => showImage(currentIndex - 1));
+document.getElementById("next-btn").addEventListener("click", () => showImage(currentIndex + 1));
+
+// Initial image
+showImage(currentIndex);
+
+// ===== Playlist & Song Modal Logic =====
+const playlistBuzzBtn = document.getElementById('playlist-buzz');
+const playlistModal = document.getElementById('playlist-modal');
+const closePlaylistBtn = document.getElementById('close-playlist-modal');
+const songModal = document.getElementById('song-modal');
+const closeSongBtn = document.getElementById('close-song-modal');
+const songTitle = document.getElementById('song-title');
+const songLinksDiv = document.getElementById('song-links');
+
+// Jam songs data
+const jamSongs = {
+  study: [
+    { title: "Soft Jam", url: "https://youtu.be/_4kHxtiuML0?si=JTAnnsuwLnK3hhiO" },
+    { title: "Productive Jam", url: "https://youtu.be/amfWIRasxtI?si=zVZHsk0XdSm2sm4i" }
+  ],
+  relax: [
+    { title: "Relax Jam", url: "https://youtu.be/bP9gMpl1gyQ" },
+    { title: "Traditional Jam", url: "https://youtu.be/ljjoYJYouGo" }
+  ],
+  meditate: [
+    { title: "Temple Jam", url: "https://youtu.be/wxwfHs3nM5g" },
+    { title: "Calm Jam", url: "https://youtu.be/LDN6AXOZL3s" }
+  ],
+  dream: [
+    { title: "Deep Nature", url: "https://youtu.be/rA7m3iKpuko" },
+    { title: "Relax Sleep", url: "https://youtu.be/rCSCPujLs14" }
+]
+}
+
+
+// Open playlist modal
+playlistBuzzBtn.addEventListener('click', () => playlistModal.classList.add('active'));
+
+// Close playlist modal
+closePlaylistBtn.addEventListener('click', () => playlistModal.classList.remove('active'));
+
+// Open song modal
+function openSongsModal(jam) {
+  const songs = jamSongs[jam];
+  songTitle.textContent = `${jam.charAt(0).toUpperCase() + jam.slice(1)} Jam Songs`;
+  songLinksDiv.innerHTML = '';
+  songs.forEach(song => {
+    const btn = document.createElement('button');
+    btn.classList.add('song-link');
+    btn.textContent = song.title;
+    btn.addEventListener('click', () => {
+      window.open(song.url, '_blank', 'noopener,noreferrer');
+    });
+    songLinksDiv.appendChild(btn);
+  });
+  songModal.classList.add('active');
+}
+
+// Close song modal
+closeSongBtn.addEventListener('click', () => songModal.classList.remove('active'));
+
+// Playlist options click
+document.querySelectorAll('#playlist-modal .option-btn').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    const jam = e.target.getAttribute('data-jam');
+    playlistModal.classList.remove('active');
+    openSongsModal(jam);
+  });
+});
+
+// ===== Food Diary =====
+const foodDiaryModal = document.getElementById("food-diary-modal");
+const foodDiarySteps = document.getElementById("food-diary-steps");
+
+const foodData = {
+  Breakfast: { Veg: { Morning: ["Poha With Peanuts","Upma With Vegetables","Idli With Sambar & Coconut Chutney"] }, "Non-Veg": { Morning: ["Omelette","Egg Bhurji",""] } },
+  Lunch: { Veg: { Afternoon: ["Dal","Paneer Curry"] }, "Non-Veg": { Afternoon: ["Chicken Curry"] } },
+  Dinner: { Veg: { Evening: ["Vegetable Soup"] }, "Non-Veg": { Evening: ["Fish Curry"] } },
+  Snacks: { Veg: { goodday: ["Fruit Bowl"] }, "Non-Veg": { Morning: ["Egg Sandwich"] } }
+};
+
+let step = 0, selectedMeal = "", selectedType = "";
+
+function openFoodDiary() {
+  step = 0; selectedMeal = ""; selectedType = "";
+  foodDiaryModal.classList.add("active");
+  showStep();
+}
+
+function closeFoodDiary() {
+  foodDiaryModal.classList.remove("active");
+  foodDiarySteps.innerHTML = "";
+}
+
+function showStep(choice) {
+  if(step === 0){
+    foodDiarySteps.innerHTML = `<h3>Select Meal</h3>` + Object.keys(foodData).map(meal => `<button onclick="selectMeal('${meal}')">${meal}</button>`).join('');
+  } else if(step === 1){
+    selectedMeal = choice;
+    foodDiarySteps.innerHTML = `<h3>Veg or Non-Veg?</h3>
+      <button class="veg-btn" onclick="selectType('Veg')">Veg</button>
+      <button class="nonveg-btn" onclick="selectType('Non-Veg')">Non-Veg</button>`;
+  } else if(step === 2){
+    selectedType = choice;
+    let times = Object.keys(foodData[selectedMeal][selectedType]);
+    foodDiarySteps.innerHTML = `<h3>Select Time</h3>` + times.map(t => `<button onclick="showFoods('${t}')">${t}</button>`).join('');
+  }
+}
+
+function selectMeal(meal){ step=1; showStep(meal); }
+function selectType(type){ step=2; showStep(type); }
+
+function showFoods(time){
+  const foods = foodData[selectedMeal][selectedType][time];
+  foodDiarySteps.innerHTML = `<h3>${selectedMeal} - ${selectedType} (${time})</h3>` +
+    foods.map(f => `<li>${f}</li>`).join('') +
+    `<br><button onclick="openFoodDiary()">Back</button>`;
+}
+
+// ===== Mood Overlay Functions =====
+const moodOverlay = document.getElementById("mood-overlay");
+const moodQuestionsDiv = document.getElementById("mood-questions");
+
+const questions = [
+  "How happy are you today? (1-5)",
+  "How stressed do you feel right now? (1-5)",
+  "How motivated do you feel today? (1-5)",
+  "How energetic are you feeling? (1-5)",
+  "How calm are you right now? (1-5)"
+];
+
+function openMoodOverlay() {
+  moodOverlay.classList.add("active");
+  showMoodQuestions();
+}
+
+function closeMoodOverlay() {
+  moodOverlay.classList.remove("active");
+  moodQuestionsDiv.innerHTML = "";
+}
+
+function showMoodQuestions() {
+  moodQuestionsDiv.innerHTML = questions.map((q,i) => `
+    <div style="margin-bottom:12px;">
+      <label>${q}</label><br>
+      <input type="number" min="1" max="5" id="q${i}" style="width:60px;">
+    </div>
+  `).join('') + `<button onclick="calculateMood()">Submit</button>`;
+}
+
+function calculateMood() {
+  let total = 0;
+  for(let i=0;i<questions.length;i++){
+    const val = parseInt(document.getElementById(`q${i}`).value);
+    if(isNaN(val) || val < 1 || val > 5){
+      alert("Please enter a number 1-5 for all questions");
+      return;
+    }
+    total += val;
+  }
+  const avg = total / questions.length;
+  let mood;
+  if(avg >= 4) mood = "🌞 Excellent mood!";
+  else if(avg >= 3) mood = "🙂 Good mood";
+  else if(avg >= 2) mood = "😐 Okay mood";
+  else mood = "😔 Low mood";
+
+  moodQuestionsDiv.innerHTML = `<h3>Your Mood Rating:</h3><p>${mood}</p>
+  <button onclick="showMoodQuestions()">Try Again</button>`;
+}
+
+// ===== Feedback Overlay =====
+function openFeedbackOverlay() {
+  document.getElementById("feedback-overlay").classList.add("active");
+}
+
+function closeFeedbackOverlay() {
+  document.getElementById("feedback-overlay").classList.remove("active");
+}
+
+// Navbar feedback button
+document.querySelector('.navbar a[href="#feedback"]').addEventListener('click', (e) => {
+  e.preventDefault();
+  openFeedbackOverlay();
+});
+
+// ===== Challenge Overlay =====
+const challengeOverlay = document.getElementById("challenge-overlay");
+const challengeListDiv = document.getElementById("challenge-list");
+const expPointsEl = document.getElementById("exp-points");
+const userRankEl = document.getElementById("user-rank");
+
+// Daily tasks
+const tasks = [
+  "Drink 8 glasses of water 💧",
+  "Meditate for 10 minutes 🧘",
+  "Go for a 20-min walk 🚶",
+  "Write 3 things you’re grateful for ✍️",
+  "Sleep at least 7 hours 😴"
+];
+
+let exp = parseInt(localStorage.getItem("expPoints")) || 0;
+updateRank();
+
+// Open/Close Overlay
+function openChallengeOverlay() {
+  challengeOverlay.classList.add("active");
+  checkDailyReset(); // reset tasks if it's a new day
+  renderChallenges();
+}
+function closeChallengeOverlay() {
+  challengeOverlay.classList.remove("active");
+}
+
+// Render tasks with checkboxes
+function renderChallenges() {
+  let completed = JSON.parse(localStorage.getItem("completedTasks")) || {};
+  challengeListDiv.innerHTML = tasks.map((task, i) => `
+    <label>
+      <input type="checkbox" data-index="${i}" ${completed[i] ? "checked" : ""}>
+      ${task}
+    </label>
+  `).join("");
+
+  // Add event listeners
+  document.querySelectorAll("#challenge-list input").forEach(cb => {
+    cb.addEventListener("change", handleTaskCheck);
+  });
+
+  expPointsEl.textContent = exp;
+}
+
+// Handle task completion
+function handleTaskCheck(e) {
+  let index = e.target.getAttribute("data-index");
+  let completed = JSON.parse(localStorage.getItem("completedTasks")) || {};
+
+  if(e.target.checked && !completed[index]) {
+    exp += 10; // Add points
+    completed[index] = true;
+  } else if(!e.target.checked && completed[index]) {
+    exp -= 10; // Remove points if unchecked (optional)
+    completed[index] = false;
+  }
+
+  localStorage.setItem("completedTasks", JSON.stringify(completed));
+  localStorage.setItem("expPoints", exp);
+
+  expPointsEl.textContent = exp;
+  updateRank();
+}
+
+// Update rank
+function updateRank() {
+  let rank = "Noobie";
+  if(exp > 1000) rank = "God level dedication 🐝";
+  else if(exp > 700) rank = "Pro 💪";
+  else if(exp > 200) rank = "Intermediate 🔥";
+  else if(exp > 50) rank = "Beginner 🌱";
+
+  userRankEl.textContent = rank;
+}
+
+// ===== Daily Reset Logic =====
+function checkDailyReset() {
+  let today = new Date().toDateString(); // e.g. "Sun Sep 07 2025"
+  let lastReset = localStorage.getItem("lastReset");
+
+  if (lastReset !== today) {
+    // Clear completed tasks but keep EXP
+    localStorage.setItem("completedTasks", JSON.stringify({}));
+    localStorage.setItem("lastReset", today);
+  }
+}
+
+
+// Observe for dynamically added overlays for blue shadow effect
+const observer = new MutationObserver((mutations) => {
+  mutations.forEach((mutation) => {
+    mutation.addedNodes.forEach((node) => {
+      if (node.nodeType === 1) { // Ensure it's an element
+        // Replace '.overlay' with the class your overlays have
+        if (node.classList.contains('overlay') || node.className.includes('jam-overlay')) {
+          node.classList.add('neon-overlay');
+        }
+      }
+    });
+  });
+});
+
+// Start observing the document body
+observer.observe(document.body, { childList: true, subtree: true });
+
+
+// Raw Color Shadow Blue
+
+
+function openOverlay(id) {
+  const overlay = document.getElementById(id);
+  overlay.classList.add('active');
+  overlay.querySelector('.overlay-content').classList.add('blue-glow');
+}
+
+function closeOverlay(id) {
+  const overlay = document.getElementById(id);
+  overlay.classList.remove('active');
+  overlay.querySelector('.overlay-content').classList.remove('blue-glow');
+}
+
+
+// ===== Motivational Quotes =====
+const quotes = [
+  "Believe in yourself and you’ll be unstoppable.",
+  "Every day is a fresh start",
+  "Be the reason someone smiles today.",
+  "Small steps every day lead to big results.",
+  "Healing is not a race; take all the time you need.",
+  "Even on the days you feel weak, choosing to keep going is a sign of strength.",
+  "Your feelings are valid. It’s okay to not be okay sometimes.",
+  "Your only limit is your mind ",
+  "You are more than your darkest thoughts.",
+  "Rest is not laziness; it’s a part of healing.",
+  "Progress in mental health is not always visible, but every step counts.",
+  "You are not alone; asking for help is a brave choice.",
+  "Your worth is not defined by your productivity.",
+  "The storm will pass, and you will still be standing",
+  "Success is not final, failure is not fatal: It is the courage to continue that counts. – Winston Churchill",
+  "Don’t watch the clock; do what it does. Keep going. – Sam Levenson",
+  "The harder you work for something, the greater you’ll feel when you achieve it.",
+  "Believe you can and you’re halfway there. – Theodore Roosevelt",
+  "It always seems impossible until it’s done. – Nelson Mandela",
+  "Challenges are what make you stronger; keep moving forward no matter how tough it gets.",
+  "Great things never come from comfort zones.",
+  "Dream bigger. Do bigger.",
+  "Your limitation—it’s only your imagination.",
+  "Success doesn’t come from what you do occasionally, it comes from what you do consistently.",
+  "Push yourself, because no one else is going to do it for you.",
+  "Small steps every day lead to big results.",
+  "Don’t stop when you’re tired, stop when you’re done.",
+  "Discipline beats motivation every single time.",
+  "Your only limit is you.",
+  "Dream big, work hard, stay consistent.",
+  "Progress is progress, no matter how small.",
+  "Success doesn’t come from what you do occasionally, it comes from what you do consistently.",
+  "Pain is temporary, pride is forever.",
+  "Believe in yourself and you’re halfway there."
+];
+
+
+function openBeeOverlay() {
+  document.getElementById("bee-overlay").classList.add("active");
+  generateQuote(); // show a random one immediately
+}
+
+function closeBeeOverlay() {
+  document.getElementById("bee-overlay").classList.remove("active");
+}
+
+function generateQuote() {
+  const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+  document.getElementById("quote").textContent = randomQuote;
+}
+
+// Open overlay when Buzz In is clicked
+document.getElementById("buzzBtn").addEventListener("click", () => {
+  document.getElementById("todo-overlay").classList.add("active");
+});
+
+// Close overlay
+function closeTodoOverlay() {
+  document.getElementById("todo-overlay").classList.remove("active");
+}
+
+// Show routine content
+function showRoutine(type) {
+  let routine = "";
+
+  if (type === "study") {
+    routine = `
+      <h2>📖 Study Routine</h2>
+      <ul>
+        <li>Morning revision</li>
+        <li>2 focused study sessions</li>
+        <li>Breaks every 45 mins</li>
+        <li>Evening recap</li>
+      </ul>`;
+  } else if (type === "daily") {
+    routine = `
+      <h2>🌞 Daily Routine</h2>
+      <ul>
+        <li>Wake up early</li>
+        <li>Exercise</li>
+        <li>Work/School</li>
+        <li>Evening walk</li>
+        <li>Sleep on time</li>
+      </ul>`;
+  } else if (type === "sleep") {
+    routine = `
+      <h2>😴 Sleep Routine</h2>
+      <ul>
+        <li>No screens before bed</li>
+        <li>Light dinner</li>
+        <li>Sleep by 11 PM</li>
+        <li>7–8 hrs of rest</li>
+      </ul>`;
+  } else if (type === "meal") {
+    routine = `
+      <h2>🍽 Meal Routine</h2>
+      <ul>
+        <li>Healthy breakfast</li>
+        <li>Balanced lunch</li>
+        <li>Evening snack</li>
+        <li>Light dinner</li>
+      </ul>`;
+  } else if (type === "self") {
+    routine = `
+      <h2>🌸 Self Routine</h2>
+      <ul>
+        <li>10 min meditation</li>
+        <li>Journaling</li>
+        <li>Hobby time</li>
+        <li>Gratitude practice</li>
+      </ul>`;
+  }
+
+  document.querySelector("#todo-overlay .overlay-content").innerHTML = `
+    ${routine}
+    <br>
+    <button class="option-btn" onclick="backToOptions()">⬅ Back</button>
+    <button class="close-btn" onclick="closeTodoOverlay()">Close</button>
+  `;
+}
+
+// Back button
+function backToOptions() {
+  document.querySelector("#todo-overlay .overlay-content").innerHTML = `
+    <h2>📅 Choose Your Routine</h2>
+    <button class="option-btn" onclick="showRoutine('study')">Study Routine</button>
+    <button class="option-btn" onclick="showRoutine('daily')">Daily Routine</button>
+    <button class="option-btn" onclick="showRoutine('sleep')">Sleep Routine</button>
+    <button class="option-btn" onclick="showRoutine('meal')">Meal Routine</button>
+    <button class="option-btn" onclick="showRoutine('self')">Self Routine</button>
+    <br><br>
+    <button class="close-btn" onclick="closeTodoOverlay()">Close</button>
+  `;
+}
+
+// Open overlay
+document.getElementById("calmBtn").addEventListener("click", () => {
+  document.getElementById("calm-overlay").classList.add("active");
+});
+
+// Close overlay
+function closeCalmOverlay() {
+  document.getElementById("calm-overlay").classList.remove("active");
+  document.getElementById("audio-player").innerHTML = ""; // stop audio
+}
+
+// Play selected song
+function playSong(type) {
+  let videoId = "";
+
+  if (type === "camping") videoId = "E77jmtut1Zc";  
+  if (type === "raining") videoId = "mPZkdNFkNps";
+  if (type === "forest-night") videoId = "3TNK916Pjto";
+  if (type === "forest-day") videoId = "HAw37tUHcOo";
+  if (type === "asmr") videoId = "xUKJ8HWxXyU";
+
+  // Remove old player if exists
+  const oldPlayer = document.getElementById("yt-player");
+  if (oldPlayer) oldPlayer.remove();
+
+  // Create new iframe only if type is not "stop"
+  if (type !== "stop") {
+    const iframe = document.createElement("iframe");
+    iframe.id = "yt-player";
+    iframe.width = "0";
+    iframe.height = "0";
+    iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&loop=1&playlist=${videoId}`;
+    iframe.frameBorder = "0";
+    iframe.allow = "autoplay";
+    document.body.appendChild(iframe);
+  }
+}
+
+function stopSong() {
+  const oldPlayer = document.getElementById("yt-player");
+  if (oldPlayer) oldPlayer.remove();
+}
+//Nvabar Credits
+function openCreditsOverlay() {
+  document.getElementById("credits-overlay").classList.add("active");
+}
+
+function closeCreditsOverlay() {
+  document.getElementById("credits-overlay").classList.remove("active");
+}
+
+//Join Hives
+function openHiveOverlay() {
+  document.getElementById("hive-overlay").classList.add("active");
+}
+
+function closeHiveOverlay() {
+  document.getElementById("hive-overlay").classList.remove("active");
+}
+
+
+
+
+
+
+const allButtons = document.querySelectorAll("button");
+
+allButtons.forEach(btn => {
+  btn.addEventListener("click", () => {
+    for (let i = 0; i < 5; i++) {
+      const bee = document.createElement("img");
+      bee.src = "https://cdn-icons-png.flaticon.com/512/616/616408.png";
+      bee.classList.add("bee-fly");
+
+      // Start at bottom of viewport
+      bee.style.left = 20 + i * 60 + "px"; // horizontal spacing so they don't overlap
+      bee.style.bottom = "10px";
+
+      document.body.appendChild(bee);
+
+      // Remove after animation
+      setTimeout(() => bee.remove(), 2000);
+    }
+  });
+});
+
+
+
+
+
+
+</script>
+
+</body>
+
+</html>
